@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Book Management System</title>
+
+    <!-- CSS file is in SAME folder -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="overlay">
+    <div class="container">
+
+        <h1>📚 Book Management System</h1>
+
+        <!-- ADD BOOK FORM -->
+        <div class="card">
+            <h2>Add Book</h2>
+
+            <form action="/books" method="post">
+                <input type="text" name="title" placeholder="Enter Book Title" required>
+                <input type="text" name="author" placeholder="Enter Author Name" required>
+                <button type="submit">Add Book</button>
+            </form>
+        </div>
+
+        <!-- VIEW BOOKS -->
+        <div class="card">
+            <h2>View All Books</h2>
+            <a href="/books" target="_blank">
+                <button class="view-btn">View Books (JSON)</button>
+            </a>
+        </div>
+
+        <!-- DELETE BOOK -->
+        <div class="card">
+            <h2>Delete Book</h2>
+
+            <form onsubmit="deleteBook(event)">
+                <input type="number" id="deleteId" placeholder="Enter Book ID" required>
+                <button class="delete-btn" type="submit">Delete Book</button>
+            </form>
+        </div>
+
+    </div>
+</div>
+
+<script>
+function deleteBook(event) {
+    event.preventDefault();
+
+    const id = document.getElementById("deleteId").value;
+
+    fetch("/books/" + id, {
+        method: "DELETE"
+    })
+    .then(() => {
+        alert("Book deleted successfully");
+        document.getElement

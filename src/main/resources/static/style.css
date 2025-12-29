@@ -1,0 +1,93 @@
+/* Reset default browser styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Full page gradient background */
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Dark transparent overlay */
+.overlay {
+    width: 100%;
+    min-height: 100vh;
+    background-color: rgba(0, 0, 0, 0.35);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Main content box */
+.container {
+    width: 420px;
+    text-align: center;
+    color: #ffffff;
+}
+
+/* Heading */
+h1 {
+    margin-bottom: 25px;
+    font-size: 28px;
+}
+
+/* Card layout */
+.card {
+    background: rgba(255, 255, 255, 0.18);
+    padding: 20px;
+    margin-bottom: 18px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+/* Card title */
+.card h2 {
+    margin-bottom: 12px;
+    font-size: 20px;
+}
+
+/* Input fields */
+input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 12px;
+    border-radius: 6px;
+    border: none;
+    outline: none;
+    font-size: 14px;
+}
+
+/* All buttons */
+button {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+/* Hover effect */
+button:hover {
+    opacity: 0.9;
+}
+
+/* View button */
+.view-btn {
+    background-color: #00c3ff;
+    color: #000000;
+}
+
+/* Delete button */
+.delete-btn {
+    background-color: #ff4b4b;
+    color: #ffffff;
+}
